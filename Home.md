@@ -1,8 +1,5 @@
 Here you'll find details about the angular update on `tumix_front` repository!
 
-# End Of Life
-[[/images/angular_eol.png]]
-
 # Update details:
 
 **Obs.: the updates made and documented on the files below are the bare minimum to make the project build and run. It's still necessary to run more tests for each update.**
@@ -18,3 +15,6 @@ Here you'll find details about the angular update on `tumix_front` repository!
 
 ## Update versions from 17 to 18:
 - [Tumix Front updates 18](./Tumix_Front_Updates_18)
+
+# End Of Life
+[[/images/angular_eol.png]]
