@@ -22,12 +22,13 @@ The code changes are exemplified below:
 
 # Identified Errors
 
-## NgModule imports
+## NgModule entryComponents
 
 [[/images/v16_1.png]]
+
+### Solutions
+- remove the entryComponents parameter
 
 ## SortablejsModule
 
 [[/images/v16_2.png]]
-
-[[/images/v16_3.png]]
