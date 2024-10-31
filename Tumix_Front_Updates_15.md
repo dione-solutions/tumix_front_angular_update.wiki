@@ -7,9 +7,11 @@ Identified erros on build:
 
 ### Solutions
 - To just make it work, we might remove it from the code. It's not sure yet if there's any possible side effect for that.
-from:
+
+**From**:
 [[/images/v15_solution_2.png]]
-to:
+
+**To**:
 [[/images/v15_solution_1.png]]
 
 ## Import errors:
@@ -17,10 +19,13 @@ to:
 
 ### Solutions
 - Update the imports to remove the `~` particle. Example:
-```
-from:
-@import '~src/styles/_variables.scss';
 
-to:
+**From**:
+```
+@import '~src/styles/_variables.scss';
+```
+
+**To**:
+```
 @import 'src/styles/_variables.scss';
 ```
