@@ -9,9 +9,11 @@ Identified erros on build:
 - To just make it work, we might remove it from the code. It's not sure yet if there's any possible side effect for that.
 
 **From**:
+
 [[/images/v15_solution_2.png]]
 
 **To**:
+
 [[/images/v15_solution_1.png]]
 
 ## Import errors:
