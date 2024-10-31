@@ -42,4 +42,4 @@ The code changes are exemplified below:
 [[/images/v16_2.png]]
 
 ### Solutions
-- this is just an initial analisys: it seems the alternatives would lead to some code refactoring since it's necessary a lib change.
+- this is just an initial analisys: it seems the alternatives would lead to some code refactoring since it's necessary a lib change. In this case, we might need some more work to update to some another "google maps" libs.
