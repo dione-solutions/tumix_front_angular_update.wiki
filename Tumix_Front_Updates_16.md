@@ -39,7 +39,7 @@ The code changes are exemplified below:
 
 ## AgmCoreModule
 
-[[/images/v16_2.png]]
+[[/images/v16_3.png]]
 
 ### Impacted Components
 
@@ -48,3 +48,11 @@ The code changes are exemplified below:
 
 ### Solutions
 - this is just an initial analisys: it seems the alternatives would lead to some code refactoring since it's necessary a lib change. In this case, we might need some more work to update to some another "google maps" libs.
+
+## Number(...) === NaN
+
+[[/images/v16_4.png]]
+
+### Solutions
+- adjust condition! Example: isNan(...)
+- reference: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/isNaN
