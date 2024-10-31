@@ -10,3 +10,6 @@ Welcome to the tumix_front_angular_update wiki!
 
 ## Update versions from 15 to 16:
 - [Tumix Front updates 16](./Tumix_Front_Updates_16)
+
+## Update versions from 16 to 17:
+- [Tumix Front updates 17](./Tumix_Front_Updates_17)
