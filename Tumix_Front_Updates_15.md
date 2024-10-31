@@ -1,0 +1,26 @@
+# Updates to version 15
+
+Identified erros on build:
+
+## Deprecated parameter:
+[[/images/v15_1.png]]
+
+### Solutions
+- To just make it work, we might remove it from the code. It's not sure yet if there's any possible side effect for that.
+from:
+[[/images/v15_solution_2.png]]
+to:
+[[/images/v15_solution_1.png]]
+
+## Import errors:
+[[/images/v15_2.png]]
+
+### Solutions
+- Update the imports to remove the `~` particle. Example:
+```
+from:
+@import '~src/styles/_variables.scss';
+
+to:
+@import 'src/styles/_variables.scss';
+```
