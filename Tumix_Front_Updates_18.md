@@ -20,4 +20,12 @@ These updates refer mainly to `@angular/common/http` module.
 
 # Identified Errors
 
-** Still under analisys. There're quite a few different occurances.
+## HttpClientModule
+
+[[/images/v18_1.png]]
+
+The automatic updates changed the HttpClientModule, but there was a remaining error on `share.module` file
+
+### Solutions
+
+- just to force it to run, it was tested to comment the module. But it's still necessary to test some other change.
