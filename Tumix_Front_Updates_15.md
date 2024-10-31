@@ -1,5 +1,8 @@
 # Updates to version 15
 
+## References:
+https://angular.dev/update-guide?v=14.0-15.0&l=2
+
 Identified erros on build:
 
 ## Deprecated parameter:
