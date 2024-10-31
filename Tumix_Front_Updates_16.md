@@ -29,6 +29,17 @@ The code changes are exemplified below:
 ### Solutions
 - remove the entryComponents parameter
 
-## SortablejsModule
+## ngx-sortablejs
 
 [[/images/v16_2.png]]
+
+### Solutions
+- update to compatible dependency (npm i ngx-sortablejs-v16)
+
+
+## AgmCoreModule
+
+[[/images/v16_2.png]]
+
+### Solutions
+- this is just an initial analisys: it seems the alternatives would lead to some code refactoring since it's necessary a lib change.
