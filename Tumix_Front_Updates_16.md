@@ -9,6 +9,8 @@ Commands:
 ng update @angular/core@16 @angular/cli@16 --force
 ```
 
+Obs.: From here on, it's necessary to update node.js to minimum version v16.13
+
 # Automatic Updates:
 When running the update command, some updates were made automatically. The following files were updated.
 
@@ -19,3 +21,13 @@ The code changes are exemplified below:
 [[/images/v16_automatic_changes_ex.png]]
 
 # Identified Errors
+
+## NgModule imports
+
+[[/images/v16_1.png]]
+
+## SortablejsModule
+
+[[/images/v16_2.png]]
+
+[[/images/v16_3.png]]
